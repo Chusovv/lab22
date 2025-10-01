@@ -1,0 +1,3 @@
+﻿  lab22.cpp
+C:\TP\lab22\lab22\lab22.cpp(10,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  lab22.vcxproj -> C:\TP\lab22\x64\Debug\lab22.exe
